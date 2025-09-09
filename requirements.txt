@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic[email]
+boto3
+insightface
+google-generativeai
+postmark
+python-dotenv
+onnxruntime
+sqlalchemy
+alembic
+python-multipart
+postmark
+resend
+pillow
+opencv-python
